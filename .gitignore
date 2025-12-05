@@ -1,0 +1,19 @@
+
+```gitignore
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de entorno
+.env
+*.log
+
+# Archivos de contenedor / cache
+node_modules/
+.vscode/
+.idea/
+*.swp
+
+# Dumps alternativos o temporales
+dump*.sql
+backup*.sql
